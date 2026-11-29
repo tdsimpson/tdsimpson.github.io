@@ -1741,7 +1741,8 @@ header>.header-actions {
 
 /* Inline links in case study text */
 .editorial-content p a,
-.editorial-content li a {
+.editorial-content li a,
+.editorial-content figcaption a {
     font-weight: 600;
     text-decoration: underline;
     text-decoration-thickness: 1px;
@@ -1753,7 +1754,9 @@ header>.header-actions {
 .editorial-content p a:hover,
 .editorial-content li a:hover,
 .editorial-content p a:focus-visible,
-.editorial-content li a:focus-visible {
+.editorial-content li a:focus-visible,
+.editorial-content figcaption a:hover,
+.editorial-content figcaption a:focus-visible {
     text-decoration-color: currentColor;
     text-decoration-thickness: 2px;
 }
