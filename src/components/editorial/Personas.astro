@@ -30,7 +30,7 @@ const { layout, items } = Astro.props;
                     </div>
                     <p class="editorial-persona-summary" set:html={persona.summary} />
                 </div>
-                <button type="button" class="editorial-persona-view case-study-image-wrap" data-image={persona.image} data-caption={`${persona.name} — Persona`}>
+                <button type="button" class="editorial-persona-view case-study-image-wrap" data-image={persona.image} data-caption={`Persona: ${persona.name}`}>
                     View persona <span class="editorial-persona-view-icon" aria-hidden="true">↗</span>
                 </button>
             </div>
